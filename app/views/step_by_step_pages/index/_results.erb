@@ -1,43 +1,45 @@
-<%= GovukPublishingComponents::AppHelpers::TableHelper.helper(self, "Documents list", { sortable: true, caption_classes: "govuk-visually-hidden" }) do |table| %>
+<div class="collections-publisher-table--nowrap-last-column">
+  <%= GovukPublishingComponents::AppHelpers::TableHelper.helper(self, "Documents list", { sortable: true, caption_classes: "govuk-visually-hidden" }) do |table| %>
 
-  <%= table.head do %>
-    <%= table.header "Title" %>
-    <%= table.header "Status" %>
-    <%= table.header "Last updated" %>
-  <% end %>
+    <%= table.head do %>
+      <%= table.header "Title" %>
+      <%= table.header "Status" %>
+      <%= table.header "Last updated" %>
+    <% end %>
 
-  <%= table.body do %>
-    <% @step_by_step_pages.each do |step_by_step_page| %>
+    <%= table.body do %>
+      <% @step_by_step_pages.each do |step_by_step_page| %>
 
-      <% preview_link = capture do %>
-        <% if step_by_step_page.has_draft? %>
-          <%= link_to "/#{step_by_step_page.slug}", step_by_step_preview_url(step_by_step_page), target: "_blank", class: "govuk-link", rel: "noopener" %>
-        <% elsif step_by_step_page.status.published? %>
-          <%= link_to "/#{step_by_step_page.slug}", published_url(step_by_step_page.slug), target: "_blank", class: "govuk-link", rel: "noopener" %>
-        <% else %>
-          /<%= step_by_step_page.slug %>
+        <% preview_link = capture do %>
+          <% if step_by_step_page.has_draft? %>
+            <%= link_to "/#{step_by_step_page.slug}", step_by_step_preview_url(step_by_step_page), target: "_blank", class: "govuk-link", rel: "noopener" %>
+          <% elsif step_by_step_page.status.published? %>
+            <%= link_to "/#{step_by_step_page.slug}", published_url(step_by_step_page.slug), target: "_blank", class: "govuk-link", rel: "noopener" %>
+          <% else %>
+            /<%= step_by_step_page.slug %>
+          <% end %>
         <% end %>
-      <% end %>
 
-      <%= table.row do %>
-        <%= table.cell render "govuk_publishing_components/components/document_list", {
-          remove_top_border: true,
-          items: [
-            {
-              link: {
-                text: step_by_step_page.title,
-                path: step_by_step_page,
+        <%= table.row do %>
+          <%= table.cell render "govuk_publishing_components/components/document_list", {
+            remove_top_border: true,
+            items: [
+              {
+                link: {
+                  text: step_by_step_page.title,
+                  path: step_by_step_page,
+                },
+                metadata: {
+                  preview_link: preview_link,
+                },
               },
-              metadata: {
-                preview_link: preview_link,
-              },
-            },
-          ],
-        } %>
+            ],
+          } %>
 
-        <%= table.cell t("step_by_step_page.statuses.#{step_by_step_page.status}") %>
-        <%= table.cell format_full_date(step_by_step_page.updated_at) %>
+          <%= table.cell(t("step_by_step_page.statuses.#{step_by_step_page.status}"), class: "govuk-table__cell--nowrap" ) %>
+          <%= table.cell format_full_date(step_by_step_page.updated_at) %>
+        <% end %>
       <% end %>
     <% end %>
   <% end %>
-<% end %>
+</div>
