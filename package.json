@@ -27,5 +27,8 @@
     "standard": "^17.1.2",
     "stylelint": "^17.16.0",
     "stylelint-config-gds": "^3.0.0"
+  },
+  "resolutions": {
+    "glob": "^14.0.6"
   }
 }
