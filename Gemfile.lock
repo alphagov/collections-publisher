@@ -3,7 +3,7 @@ GEM
   specs:
     aasm (6.0.0)
       concurrent-ruby (~> 1.0)
-    action_text-trix (2.1.19)
+    action_text-trix (2.1.20)
       railties
     actioncable (8.1.4.1)
       actionpack (= 8.1.4.1)
@@ -115,7 +115,7 @@ GEM
       rack-test (>= 0.6.3)
       regexp_parser (>= 1.5, < 3.0)
       xpath (~> 3.2)
-    chartkick (5.3.0)
+    chartkick (5.3.1)
     coderay (1.1.3)
     concurrent-ruby (1.3.8)
     connection_pool (3.0.3)
@@ -136,7 +136,7 @@ GEM
     debug_inspector (1.2.0)
     diff-lcs (1.6.2)
     domain_name (0.7.20261117)
-    drb (2.2.3)
+    drb (2.3.0)
     erb (6.0.7)
     erb_lint (0.9.0)
       activesupport
@@ -180,17 +180,13 @@ GEM
     generic_form_builder (0.13.1)
     globalid (1.5.0)
       activesupport (>= 6.1)
-    google-protobuf (4.36.2)
-      bigdecimal
+    google-protobuf (4.37.0)
       rake (~> 13.3)
-    google-protobuf (4.36.2-aarch64-linux-gnu)
-      bigdecimal
+    google-protobuf (4.37.0-aarch64-linux-gnu)
       rake (~> 13.3)
-    google-protobuf (4.36.2-arm64-darwin)
-      bigdecimal
+    google-protobuf (4.37.0-arm64-darwin)
       rake (~> 13.3)
-    google-protobuf (4.36.2-x86_64-linux-gnu)
-      bigdecimal
+    google-protobuf (4.37.0-x86_64-linux-gnu)
       rake (~> 13.3)
     googleapis-common-protos-types (1.25.0)
       google-protobuf (~> 4.26)
@@ -211,7 +207,7 @@ GEM
     govuk_personalisation (1.2.0)
       plek (>= 1.9.0)
       rails (>= 6, < 9)
-    govuk_publishing_components (71.1.0)
+    govuk_publishing_components (72.1.1)
       chartkick
       govuk_app_config
       govuk_personalisation (>= 0.7.0)
@@ -302,7 +298,7 @@ GEM
     net-http (0.10.0)
       net-protocol (>= 0.3.0)
       uri (>= 0.11.1)
-    net-imap (0.6.8)
+    net-imap (0.6.9)
       date
       net-protocol
     net-pop (0.1.2)
@@ -343,19 +339,19 @@ GEM
     omniauth-oauth2 (1.10.1)
       oauth2 (>= 2.0.2, < 3)
       omniauth (~> 2.3, >= 2.3.1)
-    opentelemetry-api (1.11.1)
+    opentelemetry-api (1.12.0)
       logger
     opentelemetry-common (0.25.2)
       opentelemetry-api (~> 1.0)
-    opentelemetry-exporter-otlp (0.37.0)
+    opentelemetry-exporter-otlp (0.37.1)
       google-protobuf (>= 3.18)
       googleapis-common-protos-types (~> 1.3)
       opentelemetry-api (~> 1.1)
       opentelemetry-common (~> 0.20)
-      opentelemetry-exporter-otlp-common (~> 0.2)
+      opentelemetry-exporter-otlp-common (~> 0.3)
       opentelemetry-sdk (~> 1.10)
       opentelemetry-semantic_conventions
-    opentelemetry-exporter-otlp-common (0.4.0)
+    opentelemetry-exporter-otlp-common (0.5.0)
       google-protobuf (>= 3.18)
       googleapis-common-protos-types (~> 1.3)
       opentelemetry-api (~> 1.1)
@@ -445,7 +441,7 @@ GEM
       opentelemetry-instrumentation-base (~> 0.25)
     opentelemetry-instrumentation-ethon (0.29.0)
       opentelemetry-instrumentation-base (~> 0.25)
-    opentelemetry-instrumentation-excon (0.29.1)
+    opentelemetry-instrumentation-excon (0.29.2)
       opentelemetry-instrumentation-base (~> 0.25)
     opentelemetry-instrumentation-faraday (0.33.0)
       opentelemetry-instrumentation-base (~> 0.25)
@@ -469,16 +465,16 @@ GEM
       opentelemetry-instrumentation-base (~> 0.25)
     opentelemetry-instrumentation-mongo (0.26.0)
       opentelemetry-instrumentation-base (~> 0.25)
-    opentelemetry-instrumentation-mysql2 (0.34.1)
+    opentelemetry-instrumentation-mysql2 (0.34.2)
       opentelemetry-helpers-mysql
       opentelemetry-helpers-sql
       opentelemetry-helpers-sql-processor (>= 0.5.1, < 1.0)
       opentelemetry-instrumentation-base (~> 0.25)
     opentelemetry-instrumentation-net_http (0.30.0)
       opentelemetry-instrumentation-base (~> 0.25)
-    opentelemetry-instrumentation-openai (0.1.0)
+    opentelemetry-instrumentation-openai (0.1.1)
       opentelemetry-instrumentation-base (~> 0.27)
-    opentelemetry-instrumentation-pg (0.37.1)
+    opentelemetry-instrumentation-pg (0.37.2)
       opentelemetry-helpers-sql
       opentelemetry-helpers-sql-processor (>= 0.5.1, < 1.0)
       opentelemetry-instrumentation-base (~> 0.25)
@@ -501,7 +497,7 @@ GEM
       opentelemetry-instrumentation-base (~> 0.25)
     opentelemetry-instrumentation-rdkafka (0.10.0)
       opentelemetry-instrumentation-base (~> 0.25)
-    opentelemetry-instrumentation-redis (0.29.0)
+    opentelemetry-instrumentation-redis (0.29.1)
       opentelemetry-instrumentation-base (~> 0.25)
     opentelemetry-instrumentation-resque (0.9.0)
       opentelemetry-instrumentation-base (~> 0.25)
@@ -509,11 +505,11 @@ GEM
       opentelemetry-instrumentation-base (~> 0.25)
     opentelemetry-instrumentation-ruby_kafka (0.25.0)
       opentelemetry-instrumentation-base (~> 0.25)
-    opentelemetry-instrumentation-sidekiq (0.29.0)
+    opentelemetry-instrumentation-sidekiq (0.29.1)
       opentelemetry-instrumentation-base (~> 0.25)
     opentelemetry-instrumentation-sinatra (0.30.1)
       opentelemetry-instrumentation-rack (~> 0.29)
-    opentelemetry-instrumentation-trilogy (0.69.1)
+    opentelemetry-instrumentation-trilogy (0.69.2)
       opentelemetry-helpers-mysql
       opentelemetry-helpers-sql
       opentelemetry-helpers-sql-processor (>= 0.5.1, < 1.0)
@@ -525,7 +521,7 @@ GEM
       opentelemetry-api (~> 1.0)
     opentelemetry-registry (0.6.3)
       opentelemetry-api (~> 1.1)
-    opentelemetry-sdk (1.13.1)
+    opentelemetry-sdk (1.14.0)
       logger
       opentelemetry-api (~> 1.1)
       opentelemetry-common (~> 0.20)
@@ -553,7 +549,7 @@ GEM
       byebug (~> 13.0)
       pry (>= 0.13, < 0.17)
     public_suffix (7.1.0)
-    puma (8.1.3)
+    puma (8.2.0)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
